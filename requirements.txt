@@ -1,0 +1,7 @@
+functions-framework==3.*
+pandas
+sqlalchemy
+psycopg2-binary
+google-cloud-storage
+pytz
+flask
